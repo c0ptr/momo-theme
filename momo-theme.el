@@ -1,7 +1,7 @@
 ;;; momo-theme.el --- momo dark theme -*- lexical-binding: t; -*-
 
 ;;; Commentary:
-;; momo 的深色变体（DeepSeek Harness 夜间配色）。
+;; momo 的深色变体（Open Color 3/4 号色 + 中性蓝灰 900 系）。
 ;; 配色表与 face 生成逻辑在 momo-themes.el。
 
 ;;; Code:
@@ -12,7 +12,7 @@
 (require 'momo-themes)
 
 (deftheme momo
-  "DeepSeek Harness inspired dark theme."
+  "A dark Emacs theme built on the Open Color palette."
   :family 'momo
   :kind 'color-scheme
   :background-mode 'dark)

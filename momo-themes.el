@@ -1,11 +1,10 @@
 ;;; momo-themes.el --- Palettes and faces for the momo themes -*- lexical-binding: t; -*-
 
 ;;; Commentary:
-;; momo 取色自 DeepSeek Harness 的代码高亮（Shiki css-variables）与界面
-;; 中性色，提供明暗两个变体：
+;; momo 是一套 Open Color 配色的明暗主题，提供两个变体：
 ;;
-;;   momo        深色（DSH dark：Open Color 3/4 号色 + neutral-bluish 900 系）
-;;   momo-light  浅色（DSH light：Open Color 7/8 号色 + neutral-bluish 50 系）
+;;   momo        深色（Open Color 3/4 号色 + 中性蓝灰 900 系）
+;;   momo-light  浅色（Open Color 7/8 号色 + 中性蓝灰 50 系）
 ;;
 ;; 两个主题共用 :family `momo'，`M-x theme-choose-variant' 可在两者间切换。
 

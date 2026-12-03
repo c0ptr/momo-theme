@@ -4,13 +4,12 @@
 [![License: GPL v3](https://img.shields.io/badge/license-GPLv3-4DABF7.svg)](LICENSE)
 [![Palette: Open Color](https://img.shields.io/badge/palette-Open%20Color-4DABF7.svg)](https://yeun.github.io/open-color/)
 
-**A day/night Emacs theme pair colored from the syntax palette of DeepSeek Harness.**
+**A day/night Emacs theme pair built on the Open Color palette.**
 
 `momo` (dark) and `momo-light` (light) are two first-class Custom themes generated
-from a single palette-driven face builder. The syntax colors come from the Shiki
-theme DeepSeek Harness uses for code, which is itself built on
-[Open Color](https://yeun.github.io/open-color/); the neutrals come from the
-harness's `neutral-bluish` scale.
+from a single palette-driven face builder. Syntax colors follow the
+[Open Color](https://yeun.github.io/open-color/) scales, with a neutral
+blue-grey scale for the UI.
 
 ![momo and momo-light preview](preview.png)
 
@@ -141,12 +140,12 @@ Syntax colors (Open Color scale in brackets):
 | constant / number / type | `#4dabf7` [blue 4] | `#1c7ed6` [blue 7] |
 | string | `#69db7c` [green 4] | `#2f9e44` [green 8] |
 | string expression | `#8ce99a` [green 3] | `#2b8a3e` [green 9] |
-| escape / regexp (DSH parameter) | `#ffa94d` [orange 4] | `#e8590c` [orange 8] |
+| escape / regexp | `#ffa94d` [orange 4] | `#e8590c` [orange 8] |
 | comment | `#adb5bd` [gray 5] | `#868e96` [gray 6] |
 | punctuation / operator | `#ced4da` [gray 4] | `#495057` [gray 7] |
 | link | `#74c0fc` [blue 3] | `#1971c2` [blue 8] |
 
-UI neutrals (harness `neutral-bluish` scale):
+UI neutrals:
 
 | Role | `momo` (dark) | `momo-light` |
 | --- | --- | --- |
@@ -186,18 +185,11 @@ Diff backgrounds are the syntax accents blended onto the page background.
 ## Notes
 
 - Emacs has no separate face for function parameters, so parameters use the
-  default foreground. DeepSeek Harness paints them orange; here orange is used
-  for escape sequences and regexp groups instead.
+  default foreground; orange is used for escape sequences and regexp groups
+  instead.
 - Colors are plain sRGB hex values. On macOS they are color-managed by the
   system, so P3 displays render them correctly.
 - The theme does not change font families, font sizes, or line heights.
-
-## Credits
-
-- Syntax colors and neutral scale: the code-highlighting theme of
-  [DeepSeek Harness](https://deepseek.com/) (Shiki `css-variables`), which
-  uses the [Open Color](https://yeun.github.io/open-color/) palette.
-- This project is not affiliated with DeepSeek.
 
 ## License
 
