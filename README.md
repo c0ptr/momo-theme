@@ -48,7 +48,7 @@ harness's `neutral-bluish` scale.
 Clone the repository somewhere Emacs can find it:
 
 ```sh
-git clone https://github.com/<your-name>/momo-theme.git ~/.emacs.d/themes/momo-theme
+git clone https://github.com/c0ptr/momo-theme.git ~/.emacs.d/themes/momo-theme
 ```
 
 ```elisp
